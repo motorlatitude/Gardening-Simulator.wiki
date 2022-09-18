@@ -1,0 +1,1 @@
+The project is stored on a combination of Github and Google Drive, leveraging something called git-lfs to store larger files on the Google Drive share whilst carrying out any tracking of changes through git and GitHub. If this sounds daunting, don't worry, we'll guide you through process of setting up access.
